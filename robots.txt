@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://musesaddam.github.io/david-lloyd-monthly-cost-guide/sitemap.xml
